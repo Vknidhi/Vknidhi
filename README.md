@@ -54,3 +54,8 @@ Goal: Becoming a Cybersecurity Professional
 <p align="left">
   <img src="https://skillicons.dev/icons?i=linux,windows,git,github,vscode,flask" />
 </p>
+## 🐍 Contribution Snake
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Vknidhi/Vknidhi/output/snake.svg" alt="Snake animation" width="100%"/>
+</div>
