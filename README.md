@@ -9,21 +9,49 @@ My personal github profile
 </div>
 ## 🛡️ About Me
 
-​```yaml
+​## 🛡️ About Me
+
+```yaml
 Name: Vignesh Kumar Nidhi
 Education: B.Tech Computer Science & Engineering
 College: Sri Manakula Vinayagar Engineering College
 Domain: Cybersecurity
-Specialization: Defensive Security | Blue Team
+Focus: Defensive Security | Blue Team
+
 Interests:
   - Network Security
   - Threat Detection
   - Vulnerability Assessment
   - Security Automation
+
 Currently Learning:
   - API Security
   - Digital Forensics
   - Security Engineering
-Goal: Becoming a Cybersecurity Professional
 
-​```
+Goal: Becoming a Cybersecurity Professional
+```
+## 💻 Technical Arsenal
+
+### Programming Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,bash" />
+</p>
+
+### Cybersecurity & Networking
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Nmap-004170?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-049FD9?style=for-the-badge&logo=cisco&logoColor=white"/>
+</p>
+
+### Development Tools & Platforms
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,windows,git,github,vscode,flask" />
+</p>
