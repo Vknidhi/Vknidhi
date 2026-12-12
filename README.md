@@ -1,13 +1,13 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:000000,30:001a00,60:003b00,100:00FF41&text=Vignesh%20Kumar%20Nidhi&fontSize=46&fontColor=00FF41&fontAlignY=38&desc=Cybersecurity%20Engineer%20in%20the%20Making%20%7C%20Blue%20Team%20%7C%20CSE%20Student&descAlignY=58&descSize=18&animation=twinkling"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:000000,50:003b00,100:008f39&section=header&text=Vignesh%20Kumar%20Nidhi&fontSize=40&fontColor=00FF41&fontAlign=50&fontAlignY=35&desc=Computer%20Science%20%26%20Engineering&descSize=18&descAlign=50&descAlignY=55&animation=fadeIn"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=800&color=00FF41&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=100&lines=%24+whoami;Vignesh+Kumar+Nidhi;%24+init+cyber_profile.sh;Blue+Team+%7C+Defensive+Security+%7C+Builder;%24+status;Learning.+Building.+Securing." />
+<img width="100%" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1500&color=00FF41&center=true&vCenter=true&multiline=false&repeat=true&width=750&height=60&lines=Computer+Science+%26+Engineering+Student;Cybersecurity+%26+Defensive+Security;Network+Security+%26+Threat+Detection;Security+Automation+%26+Engineering;Building+Secure+and+Resilient+Systems"/>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Vknidhi&label=PROFILE+VIEWS&color=00ff41&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/Vknidhi?label=FOLLOWERS&style=for-the-badge&color=00ff41&labelColor=0d1117" />
-  <img src="https://img.shields.io/github/stars/Vknidhi?affiliations=OWNER&style=for-the-badge&color=00ff41&labelColor=0d1117" />
+<p>
+  <img src="https://komarev.com/ghpvc/?username=Vknidhi&label=PROFILE+VIEWS&color=008f39&style=for-the-badge"/>
+  <img src="https://img.shields.io/github/followers/Vknidhi?label=FOLLOWERS&style=for-the-badge&color=008f39&labelColor=0d1117"/>
+  <img src="https://img.shields.io/github/stars/Vknidhi?affiliations=OWNER&style=for-the-badge&color=008f39&labelColor=0d1117"/>
 </p>
 
 </div>
