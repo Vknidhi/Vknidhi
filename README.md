@@ -6,9 +6,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Initializing+Security+Protocol...;Access+Granted;Cybersecurity+Enthusiast;Blue+Team+%7C+Defensive+Security;Learn.+Build.+Secure."/>
 
 </div>
-## 🛡️ About Me
 
-​## 🛡️ About Me
 
 ```yaml
 Name: Vignesh Kumar Nidhi
@@ -54,7 +52,7 @@ Goal: Becoming a Cybersecurity Professional
 <p align="left">
   <img src="https://skillicons.dev/icons?i=linux,windows,git,github,vscode,flask" />
 </p>
-## 🐍 Contribution Snake
+## CONTRIBUTION SNAKE
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Vknidhi/Vknidhi/output/snake.svg" alt="Snake animation" width="100%"/>
