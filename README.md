@@ -1,20 +1,20 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:000000,50:003b00,100:008f39&section=header&text=Vignesh%20Kumar%20Nidhi&fontSize=40&fontColor=00FF41&fontAlign=50&fontAlignY=35&desc=Computer%20Science%20%26%20Engineering&descSize=18&descAlign=50&descAlignY=55&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:003b00&height=220&section=header&text=Vignesh%20Kumar%20Nidhi&fontSize=40&fontColor=00FF41&fontAlignY=35&animation=fadeIn"/>
 
-<img width="100%" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1500&color=00FF41&center=true&vCenter=true&multiline=false&repeat=true&width=750&height=60&lines=Computer+Science+%26+Engineering+Student;Cybersecurity+%26+Defensive+Security;Network+Security+%26+Threat+Detection;Security+Automation+%26+Engineering;Building+Secure+and+Resilient+Systems"/>
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=750&height=60&lines=Computer+Science+Engineering+Student;Cybersecurity+Enthusiast;Defensive+Security+and+Blue+Team;Network+Security+and+Threat+Detection;Building+Secure+and+Resilient+Systems"/>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=Vknidhi&label=PROFILE+VIEWS&color=008f39&style=for-the-badge"/>
-  <img src="https://img.shields.io/github/followers/Vknidhi?label=FOLLOWERS&style=for-the-badge&color=008f39&labelColor=0d1117"/>
-  <img src="https://img.shields.io/github/stars/Vknidhi?affiliations=OWNER&style=for-the-badge&color=008f39&labelColor=0d1117"/>
+<img src="https://komarev.com/ghpvc/?username=Vknidhi&color=008f39&style=for-the-badge"/>
+<img src="https://img.shields.io/github/followers/Vknidhi?style=for-the-badge&color=008f39"/>
+<img src="https://img.shields.io/github/stars/Vknidhi?style=for-the-badge&color=008f39"/>
 </p>
 
 </div>
 
 ---
 
-## 🛡️ About Me
+
 
 ```yaml
 Name: Vignesh Kumar Nidhi
